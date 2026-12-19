@@ -1,0 +1,14 @@
+{
+  "description": "Agenda Cheia: painel simples, automação oficial Meta configurável e desligada por padrão; humano só quando solicitado.",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "agenda-cheia-app",
+  "private": true,
+  "scripts": {
+    "check": "node --check server.js && node --check src/engine.js && node --check src/adapters.js && node --check src/scheduler.js && node --check src/store.js && node --test",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "version": "0.6.0"
+}

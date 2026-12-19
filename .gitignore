@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+app/data/state.json
+app/data/state.json.tmp
+app/data/backups/
+*.backup.json
+*.log
+.DS_Store
