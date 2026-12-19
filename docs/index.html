@@ -1,13 +1,95 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agenda Cheia no WhatsApp</title><meta name="description" content="Confirmação, remarcação assistida e recuperação de faltas para pequenas clínicas pelo WhatsApp, com humano quando necessário."><style>
-:root{--ink:#10231f;--muted:#52665f;--brand:#0b6b57;--brand2:#0a4f43;--bg:#f4f7f5;--card:#fff;--line:#dce7e1;--gold:#c9a45c}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:radial-gradient(900px 500px at 85% -10%,#dff2e9,transparent),var(--bg);line-height:1.55}a{color:var(--brand);font-weight:650}.wrap{max-width:1060px;margin:auto;padding:28px 20px 56px}header{display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:-.02em}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,var(--brand),var(--brand2));color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 12px 28px #0b6b5733}.hero{padding:64px 0 34px;max-width:780px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:var(--brand)}h1{font-size:clamp(38px,6vw,64px);line-height:1.02;letter-spacing:-.045em;margin:14px 0}.lead{font-size:20px;color:var(--muted);max-width:680px}.cta{display:inline-block;margin-top:22px;background:linear-gradient(145deg,var(--brand),var(--brand2));color:#fff;text-decoration:none;padding:15px 22px;border-radius:14px;box-shadow:0 14px 30px #0b6b5740}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 10px 30px #10231f0d}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted)}section{margin-top:42px}h2{font-size:30px;letter-spacing:-.03em}.price{border-top:4px solid var(--gold)}.small{color:var(--muted);font-size:14px}footer{border-top:1px solid var(--line);margin-top:52px;padding-top:22px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}:focus-visible{outline:3px solid #7cc7ae;outline-offset:3px}@media(max-width:640px){.hero{padding-top:42px}header{align-items:flex-start}}
-</style></head><body><div class="wrap"><header><div class="logo"><span class="mark" aria-hidden="true">✓</span>Agenda Cheia</div><nav aria-label="Principal"><a href="#como-funciona">Como funciona</a> · <a href="#piloto">Piloto</a> · <a href="#privacidade">Privacidade</a></nav></header>
-<main><div class="hero"><div class="eyebrow">Para pequenas clínicas</div><h1>Menos faltas. Recepção mais leve.</h1><p class="lead">Confirmação, remarcação assistida, recuperação de faltas e registro fora do horário pelo WhatsApp — com a equipe humana entrando quando o paciente pede ou o caso foge do roteiro.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20a%20Agenda%20Cheia">Pedir uma demonstração</a></div>
-<section id="como-funciona"><h2>Como funciona</h2><div class="grid">
-<article class="card"><h3>1. Confirma</h3><p>Lembrete claro, no tom aprovado pela clínica, com resposta simples: confirmar, remarcar ou falar com a equipe.</p></article>
-<article class="card"><h3>2. Organiza</h3><p>Remarcações e pendências viram uma fila simples para a recepção decidir, sem substituir o sistema da clínica.</p></article>
-<article class="card"><h3>3. Recupera</h3><p>Quem faltou recebe uma chance de remarcar. Fora do horário, o pedido fica registrado para o próximo expediente.</p></article>
-<article class="card"><h3>Humano no comando</h3><p>Caso sensível, urgência ou texto fora do roteiro vai para a equipe. Sem orientação clínica automática.</p></article>
-</div></section>
-<section id="piloto"><h2>Piloto acompanhado</h2><div class="card price"><p><strong>Primeiras clínicas:</strong> implantação de R$ 997 em 2x de R$ 498,50, segunda parcela só na entrada em operação, mais R$ 497/mês após funcionar. Sem fidelidade; cancelamento da mensalidade com 7 dias de aviso.</p><p class="small">Preço normal: R$ 1.997 de implantação + R$ 697/mês. Medição de 30 dias, sem promessa de agenda cheia ou de um número fechado de recuperações.</p></div></section>
-<section id="privacidade"><h2>Privacidade</h2><p>Usamos apenas os dados necessários para operar a agenda: nome, telefone, data, hora, profissional e status. Não coletamos prontuário, exames, prescrições ou diagnóstico. A clínica aprova os textos antes do uso e pode pedir exportação ou exclusão dos dados conforme o contrato.</p></section>
-</main><footer><span>Agenda Cheia no WhatsApp</span><a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></footer></div></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#04231c">
+<title>Agenda Cheia no WhatsApp — menos faltas, recepção mais leve</title>
+<meta name="description" content="Confirmação, remarcação assistida e recuperação de faltas para pequenas clínicas pelo WhatsApp. Humano só quando solicitado, em caso sensível ou fora do roteiro.">
+<meta property="og:title" content="Agenda Cheia no WhatsApp">
+<meta property="og:description" content="Menos faltas. Recepção mais leve. Piloto acompanhado para pequenas clínicas.">
+<meta property="og:type" content="website">
+<style>
+:root{--pine:#04231c;--pine2:#084236;--teal:#0b7261;--mint:#34c79e;--mint-soft:#e2f4ec;--gold:#c9a35c;--ink:#0c1f1a;--muted:#52665f;--line:#dce7e1;--bg:#f4f7f5;--card:#fff;--r:22px;--shadow:0 24px 60px -24px rgba(4,35,28,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:light}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:radial-gradient(1000px 520px at 88% -8%,rgba(52,199,158,.20),transparent 60%),radial-gradient(800px 460px at -10% 4%,rgba(201,163,92,.14),transparent 55%),var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);font-weight:700}.wrap{max-width:1120px;margin:auto;padding:0 22px}header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(244,247,245,.82);border-bottom:1px solid rgba(220,231,225,.8)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0}.logo{display:flex;gap:12px;align-items:center;font-weight:850;letter-spacing:-.02em;color:var(--pine);text-decoration:none}.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#17a98a,var(--pine2));color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 14px 30px -12px rgba(8,66,54,.65)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:15px}nav a:hover{color:var(--pine)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:76px 0 54px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:850;color:var(--teal)}h1{font-size:clamp(42px,6.4vw,72px);line-height:.98;letter-spacing:-.05em;margin:16px 0;color:var(--pine);text-wrap:balance}h1 em{font-style:normal;color:var(--teal)}.lead{font-size:20px;color:var(--muted);max-width:620px;margin:0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:15px 24px;border-radius:16px;background:linear-gradient(145deg,#0d8570,var(--pine2));color:#fff;text-decoration:none;box-shadow:0 18px 36px -16px rgba(8,66,54,.65)}.cta.secondary{background:#fff;color:var(--pine);border:1px solid var(--line);box-shadow:none}.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:700;color:var(--muted)}
+.phone{background:linear-gradient(165deg,var(--pine2),var(--pine));border-radius:34px;padding:18px;box-shadow:var(--shadow);color:#eaf6f1}.phone-top{display:flex;justify-content:space-between;align-items:center;padding:6px 8px 16px;font-size:14px;color:#a9d8c8}.chat{background:#e9f2ec;border-radius:24px;padding:20px;color:var(--ink);min-height:430px}.bubble{max-width:88%;padding:14px 16px;border-radius:8px 18px 18px 18px;background:#fff;box-shadow:0 8px 22px -14px rgba(4,35,28,.35);margin:0 0 12px}.bubble.me{margin-left:auto;background:#d9f2df;border-radius:18px 8px 18px 18px}.bubble small{display:block;color:var(--muted);margin-top:7px}.quick{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}.quick span{background:#fff;border:1.5px solid #b9dcc9;color:var(--pine2);border-radius:999px;padding:9px 13px;font-weight:800;font-size:14px}.status{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 15px;font-weight:750}.dot{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px rgba(52,199,158,.18)}
+section{padding:54px 0}.section-head{max-width:760px;margin-bottom:28px}h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.035em;color:var(--pine);margin:10px 0;text-wrap:balance}.sub{color:var(--muted);font-size:18px;margin:0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:0 12px 34px -22px rgba(4,35,28,.28)}.card .num{width:42px;height:42px;border-radius:13px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-weight:900;margin-bottom:16px}.card h3{margin:0 0 8px;color:var(--pine)}.card p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border-radius:28px;padding:32px}.panel.dark{background:linear-gradient(155deg,var(--pine2),var(--pine));color:#eaf6f1}.panel.dark h2,.panel.dark h3{color:#fff}.panel.light{background:#fff;border:1px solid var(--line)}ul.clean{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}ul.clean li{padding-left:30px;position:relative}ul.clean li:before{content:"✓";position:absolute;left:0;color:var(--mint);font-weight:900}
+.price{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}.price-main{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:28px;padding:34px;box-shadow:var(--shadow)}.amount{font-size:clamp(34px,5vw,54px);font-weight:900;letter-spacing:-.04em;color:var(--pine);line-height:1.05}.small{color:var(--muted);font-size:14.5px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:0 0 12px}summary{cursor:pointer;font-weight:850;color:var(--pine);min-height:44px}details p{color:var(--muted);margin:10px 0 0}
+.final{background:linear-gradient(155deg,var(--pine2),var(--pine));color:#eaf6f1;border-radius:32px;padding:46px;text-align:center}.final h2{color:#fff}.final p{color:#c4e4d7;max-width:680px;margin:0 auto 26px}footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+:focus-visible{outline:3px solid rgba(52,199,158,.85);outline-offset:3px;border-radius:10px}.skip{position:absolute;left:16px;top:-70px;background:#fff;padding:12px 16px;border-radius:12px;z-index:50}.skip:focus{top:12px}
+@media(max-width:900px){.hero,.split,.price{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}nav{display:none}.hero{padding-top:48px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.chat{min-height:auto}.final,.panel,.price-main{padding:28px 22px}.actions .cta{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap nav"><a class="logo" href="#"><span class="mark" aria-hidden="true">✓</span>Agenda Cheia</a><nav aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#piloto">Piloto</a><a href="#privacidade">Privacidade</a><a href="#faq">Perguntas</a></nav></div></header>
+<main id="conteudo" class="wrap">
+<div class="hero">
+<div>
+<div class="eyebrow">Para pequenas clínicas</div>
+<h1>Menos faltas. <em>Recepção mais leve.</em></h1>
+<p class="lead">Confirmação, remarcação assistida, recuperação de faltas e registro fora do horário pelo WhatsApp — com a equipe humana entrando quando o paciente pede, em caso sensível ou fora do roteiro.</p>
+<div class="actions"><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20a%20Agenda%20Cheia">Pedir uma demonstração</a><a class="cta secondary" href="#como-funciona">Ver como funciona</a></div>
+<div class="trust" aria-label="Compromissos"><span>Textos aprovados pela clínica</span><span>Sem orientação clínica automática</span><span>Sem promessa de resultado</span></div>
+</div>
+<div class="phone" aria-label="Exemplo ilustrativo de conversa no WhatsApp">
+<div class="phone-top"><span>Clínica Exemplo</span><span>WhatsApp</span></div>
+<div class="chat">
+<p class="bubble">Olá, Maria. Sua consulta é amanhã às 9h com a Dra. Ana. Você confirma?<small>Mensagem ilustrativa</small></p>
+<div class="quick"><span>Confirmar</span><span>Remarcar</span><span>Falar com a clínica</span></div>
+<p class="bubble me">Confirmar</p>
+<p class="bubble">Perfeito, presença registrada. Se precisar mudar, é só chamar aqui.</p>
+<div class="status"><span class="dot" aria-hidden="true"></span>Agenda atualizada · recepção só entra se precisar</div>
+</div>
+</div>
+</div>
+
+<section id="como-funciona">
+<div class="section-head"><div class="eyebrow">Como funciona</div><h2>Um fluxo fechado, fácil de controlar.</h2><p class="sub">A clínica decide horário, preço e conduta. O sistema organiza a conversa e chama humano na exceção.</p></div>
+<div class="grid">
+<article class="card"><div class="num">1</div><h3>Confirma</h3><p>Lembrete claro, no tom aprovado pela clínica, com resposta simples: confirmar, remarcar ou falar com a equipe.</p></article>
+<article class="card"><div class="num">2</div><h3>Organiza</h3><p>Remarcações e pendências viram uma fila simples para a recepção decidir, sem substituir o sistema da clínica.</p></article>
+<article class="card"><div class="num">3</div><h3>Recupera</h3><p>Quem faltou recebe uma chance de remarcar. Fora do horário, o pedido fica registrado para o próximo expediente.</p></article>
+<article class="card"><div class="num">✓</div><h3>Humano no comando</h3><p>Caso sensível, urgência ou texto fora do roteiro vai para a equipe. Sem diagnóstico ou orientação clínica automática.</p></article>
+</div>
+</section>
+
+<section>
+<div class="split">
+<div class="panel dark"><div class="eyebrow">Controle da clínica</div><h2>Automação com freio, não caixa-preta.</h2><ul class="clean"><li>Textos aprovados antes do uso</li><li>Pause quando algo parecer errado</li><li>Remarcação só com confirmação da recepção</li><li>Relatório de 30 dias para decidir com dados</li></ul></div>
+<div class="panel light"><div class="eyebrow">Para a recepção</div><h2>Uma tarefa por vez.</h2><p class="sub">Painel em português claro, botões grandes e ajuda nomeada: “Não sei o que fazer”. A pessoa confere, envia ou registra a resposta sem precisar decorar o sistema.</p><ul class="clean"><li>Conferir → enviar → registrar resposta</li><li>Desfazer após ação</li><li>Confirmação antes de cancelar ou marcar falta</li></ul></div>
+</div>
+</section>
+
+<section id="piloto">
+<div class="section-head"><div class="eyebrow">Piloto acompanhado</div><h2>Preço claro, medição honesta.</h2></div>
+<div class="price">
+<div class="price-main"><p class="small">Primeiras clínicas</p><div class="amount">R$ 997 em 2x<br>+ R$ 497/mês</div><p>Implantação em 2 parcelas de R$ 498,50, com a segunda só na entrada em operação. Mensalidade começa após funcionar. Sem fidelidade; cancelamento com 7 dias de aviso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20o%20piloto%20Agenda%20Cheia">Conversar sobre o piloto</a></div>
+<div class="card"><h3>O que está incluído</h3><ul class="clean"><li>1 unidade e 1 número de WhatsApp</li><li>Até 600 agendamentos/mês</li><li>Até 2 lembretes por agendamento</li><li>1 recuperação por falta</li><li>Avaliação só após atendimento e opt-in</li></ul><p class="small">Preço normal: R$ 1.997 de implantação + R$ 697/mês. Excedente de mensagens a custo, com relatório. Sem promessa de agenda cheia ou de um número fechado de recuperações.</p></div>
+</div>
+</section>
+
+<section id="privacidade">
+<div class="section-head"><div class="eyebrow">Privacidade</div><h2>Só os dados necessários para a agenda.</h2><p class="sub">Nome, telefone, data, hora, profissional e status. Não coletamos prontuário, exames, prescrições ou diagnóstico. A clínica aprova os textos antes do uso e pode pedir exportação ou exclusão dos dados conforme o contrato.</p></div>
+</section>
+
+<section id="faq">
+<div class="section-head"><div class="eyebrow">Perguntas frequentes</div><h2>Antes de decidir</h2></div>
+<details><summary>Isso substitui minha recepção?</summary><p>Não. O fluxo cuida do repetitivo e organizado. Remarcação, caso sensível, urgência e qualquer coisa fora do roteiro vão para a equipe.</p></details>
+<details><summary>Vocês garantem menos faltas?</summary><p>Não garantimos resultado. Garantimos implantação acompanhada e medição de 30 dias com os números da clínica para decidir a continuidade.</p></details>
+<details><summary>Preciso trocar meu sistema de agenda?</summary><p>Não no piloto. Começamos com uma fonte de agenda combinada e simples, sem integrar prontuário ou sistema fechado.</p></details>
+<details><summary>O número continua sendo da clínica?</summary><p>Sim. Não pedimos senha e não usamos automação não oficial por QR. A rota oficial é combinada antes de qualquer conexão.</p></details>
+</section>
+
+<section><div class="final"><h2>Quer ver funcionando com a cara da sua clínica?</h2><p>Peça uma demonstração curta. Mostramos confirmação, remarcação, caso sensível e relatório sem compromisso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Agenda%20Cheia">Pedir demonstração por email</a></div></section>
+</main>
+<footer class="wrap"><span>Agenda Cheia no WhatsApp</span><a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></footer>
+</body>
+</html>

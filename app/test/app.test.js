@@ -346,3 +346,12 @@ test('webhook HTTP: verificação GET e assinatura HMAC POST', async () => {
     if (oldSecret === undefined) delete process.env.WHATSAPP_APP_SECRET; else process.env.WHATSAPP_APP_SECRET = oldSecret;
   }
 });
+
+test('recepção premium: progresso, tranquilidade e erro junto do campo', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'public', 'index.html'), 'utf8');
+  assert.match(html, /task-progress/);
+  assert.match(html, /Sem pressa/);
+  assert.match(html, /rescheduleError/);
+  assert.match(html, /Algo está errado/);
+  assert.match(html, /Não sei o que fazer/);
+});
