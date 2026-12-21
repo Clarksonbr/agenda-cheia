@@ -36,6 +36,75 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 .founder{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.founder span{background:var(--mint-soft);color:var(--pine2);border-radius:999px;padding:9px 14px;font-weight:800;font-size:14px}
 @media(max-width:900px){.calc{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.timeline{grid-template-columns:1fr}.calc-form,.calc-out{padding:26px 22px}}
+
+/* Mobile-first polish: celular sem rolagem lateral, alvos grandes e leitura confortável */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video{max-width:100%;height:auto}
+p,li,td,th,summary{overflow-wrap:break-word}
+.mobile-cta{display:none}
+@media(max-width:900px){
+  .nav{flex-wrap:wrap;padding:12px 0 10px;gap:10px}
+  .logo{min-height:48px}
+  nav{display:flex;order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:8px;padding:2px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--pine);font-weight:750}
+  .hero{gap:30px;padding:42px 0 38px}
+  section{padding:42px 0}
+  .preview-card{min-height:auto}
+}
+@media(max-width:640px){
+  body{font-size:17px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .wrap{padding-left:18px;padding-right:18px}
+  .hero{padding:34px 0 30px;gap:26px}
+  h1{font-size:clamp(38px,11.5vw,48px);line-height:1.02;letter-spacing:-.04em}
+  h2{font-size:clamp(28px,8vw,36px)}
+  .lead{font-size:18.5px;line-height:1.55}
+  .sub{font-size:17px}
+  .eyebrow{font-size:11.5px;letter-spacing:.14em}
+  .actions{gap:10px;margin-top:24px}
+  .cta{width:100%;min-height:56px;padding:15px 18px;text-align:center}
+  .trust{gap:8px}.trust span{padding:9px 12px;font-size:13px}
+  .phone{border-radius:28px;padding:14px}
+  .chat{border-radius:20px;padding:16px;min-height:auto}
+  .bubble{max-width:94%;padding:13px 15px}
+  .quick span{padding:10px 13px}
+  .status{align-items:flex-start}
+  .card,.timeline li{padding:22px 20px}
+  .panel,.final,.price-main,.calc-form,.calc-out{padding:26px 20px;border-radius:24px}
+  .amount{font-size:clamp(32px,9.5vw,44px)}
+  .preview{padding:26px 18px;border-radius:26px}
+  .scenario-tabs{gap:8px;margin:20px 0}
+  .scenario-tabs button{flex:1 1 calc(50% - 8px);min-height:52px;padding:12px 10px}
+  .preview-card{padding:18px 16px;border-radius:20px}
+  .preview-chat{padding:14px;min-height:210px}
+  .preview-actions button{flex:1 1 calc(50% - 9px);min-height:52px;padding:12px 10px}
+  .preview-reset{width:100%;min-height:52px}
+  .field input{min-height:60px;font-size:18px}
+  details{padding:6px 18px}
+  summary{display:flex;align-items:center;min-height:52px;padding:8px 0}
+  footer{padding-bottom:28px}
+  footer a{display:inline-flex;align-items:center;min-height:48px}
+  .mobile-cta{display:block;position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30}
+  .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:18px;background:linear-gradient(145deg,#0d8570,var(--pine2));color:#fff;text-decoration:none;font-weight:850;box-shadow:0 18px 38px -14px rgba(4,35,28,.55)}
+  /* Comparativo vira cards empilhados, sem tabela larga */
+  .compare-wrap{overflow:visible;border:0;background:transparent;box-shadow:none;border-radius:0}
+  table.compare{min-width:0;display:block}
+  table.compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  table.compare tbody{display:grid;gap:14px}
+  table.compare tr{display:block;background:#fff;border:1px solid var(--line);border-radius:22px;padding:8px 20px 14px;box-shadow:0 12px 34px -22px rgba(4,35,28,.28)}
+  table.compare th,table.compare td{display:block;width:auto;padding:12px 0;border-bottom:1px solid var(--line)}
+  table.compare tbody th{font-size:18px;padding-top:16px}
+  table.compare td:before{content:attr(data-label);display:block;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:5px}
+  table.compare td.hl{background:transparent}
+  table.compare tr td:last-child{border-bottom:0}
+}
+@media(max-width:380px){
+  .wrap{padding-left:16px;padding-right:16px}
+  h1{font-size:37px}
+  .preview{padding:24px 14px}
+  .scenario-tabs button,.preview-actions button{flex-basis:100%}
+  .trust span{width:100%;text-align:center}
+}
 </style>
 </head>
 <body>
@@ -132,13 +201,13 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 <div class="compare-wrap"><table class="compare">
 <thead><tr><th scope="col">Critério</th><th scope="col">DIY / self-service</th><th scope="col">Agenda Cheia — piloto assistido</th></tr></thead>
 <tbody>
-<tr><th scope="row">Mensalidade</th><td>Em geral menor; mensagens da Meta à parte</td><td class="hl">R$ 497/mês no piloto, após funcionar; excedente a custo com relatório</td></tr>
-<tr><th scope="row">Quem configura</th><td>Você ou sua recepção, entre um atendimento e outro</td><td class="hl">Configuramos fluxo, textos e fila com você</td></tr>
-<tr><th scope="row">Textos e tom</th><td>Modelos genéricos que você adapta</td><td class="hl">Textos no tom da clínica, aprovados antes do uso</td></tr>
-<tr><th scope="row">Recepção</th><td>Aprende a ferramenta sozinha</td><td class="hl">Treinamento e painel de uma tarefa por vez</td></tr>
-<tr><th scope="row">Caso sensível</th><td>Depende de você configurar a regra certa</td><td class="hl">Regra fechada: humano assume, sem orientação clínica automática</td></tr>
-<tr><th scope="row">Prova de valor</th><td>Relatório da própria ferramenta</td><td class="hl">Baseline + relatório de 30 dias para decidir a continuidade</td></tr>
-<tr><th scope="row">Se não funcionar</th><td>Você cancela a ferramenta e perde o tempo investido</td><td class="hl">Sem fidelidade; se a implantação atrasar por nossa culpa, a segunda parcela não vence e a mensalidade não começa</td></tr>
+<tr><th scope="row">Mensalidade</th><td data-label="DIY / self-service">Em geral menor; mensagens da Meta à parte</td><td class="hl" data-label="Agenda Cheia — piloto assistido">R$ 497/mês no piloto, após funcionar; excedente a custo com relatório</td></tr>
+<tr><th scope="row">Quem configura</th><td data-label="DIY / self-service">Você ou sua recepção, entre um atendimento e outro</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Configuramos fluxo, textos e fila com você</td></tr>
+<tr><th scope="row">Textos e tom</th><td data-label="DIY / self-service">Modelos genéricos que você adapta</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Textos no tom da clínica, aprovados antes do uso</td></tr>
+<tr><th scope="row">Recepção</th><td data-label="DIY / self-service">Aprende a ferramenta sozinha</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Treinamento e painel de uma tarefa por vez</td></tr>
+<tr><th scope="row">Caso sensível</th><td data-label="DIY / self-service">Depende de você configurar a regra certa</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Regra fechada: humano assume, sem orientação clínica automática</td></tr>
+<tr><th scope="row">Prova de valor</th><td data-label="DIY / self-service">Relatório da própria ferramenta</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Baseline + relatório de 30 dias para decidir a continuidade</td></tr>
+<tr><th scope="row">Se não funcionar</th><td data-label="DIY / self-service">Você cancela a ferramenta e perde o tempo investido</td><td class="hl" data-label="Agenda Cheia — piloto assistido">Sem fidelidade; se a implantação atrasar por nossa culpa, a segunda parcela não vence e a mensalidade não começa</td></tr>
 </tbody></table></div>
 <p class="small" style="margin-top:14px">Se sua equipe já domina automação e tem tempo para configurar, o DIY pode bastar. O piloto faz sentido quando falta tempo, não ferramenta.</p>
 </section>
@@ -184,6 +253,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 
 <section><div class="final"><h2>Quer ver funcionando com a cara da sua clínica?</h2><p>Peça uma demonstração curta. Mostramos confirmação, remarcação, caso sensível e relatório sem compromisso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Agenda%20Cheia">Pedir demonstração por email</a></div></section>
 </main>
+<div class="mobile-cta"><a href="#piloto">Ver piloto e preço</a></div>
 <footer class="wrap"><span>Agenda Cheia no WhatsApp</span><a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></footer>
 
 <script>
