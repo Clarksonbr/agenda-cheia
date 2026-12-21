@@ -29,11 +29,18 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 @media(max-width:900px){.preview-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.preview{padding:26px 20px}.preview-card{min-height:auto;padding:18px}.scenario-tabs button{flex:1 1 42%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px}.calc-form,.calc-out{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:0 12px 34px -22px rgba(4,35,28,.28)}.calc-out{background:linear-gradient(155deg,var(--pine2),var(--pine));color:#eaf6f1}.calc-out h3{color:#fff;margin-top:0}.field{margin:0 0 20px}.field label{display:block;font-weight:850;color:var(--pine);margin-bottom:8px}.field input{width:100%;min-height:58px;border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;font:inherit;font-size:18px;font-variant-numeric:tabular-nums;background:#fbfdfc;color:var(--ink)}.field input:focus{border-color:var(--teal);outline:3px solid rgba(52,199,158,.35)}.field .hint{color:var(--muted);font-size:14px;margin:6px 0 0}.calc-result{border-top:1px solid rgba(255,255,255,.18);padding:16px 0}.calc-result:first-of-type{border-top:0}.calc-result span{display:block;color:#b9ddcf;font-size:14.5px}.calc-result strong{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.calc-note{color:#c4e4d7;font-size:14.5px}
+.compare-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 12px 34px -22px rgba(4,35,28,.28)}table.compare{width:100%;border-collapse:collapse;min-width:720px}table.compare th,table.compare td{text-align:left;vertical-align:top;padding:18px 20px;border-bottom:1px solid var(--line)}table.compare thead th{background:var(--pine);color:#fff;font-size:17px}table.compare tbody th{color:var(--pine);width:24%}table.compare td{color:var(--muted)}table.compare td.hl{background:var(--mint-soft);color:var(--ink);font-weight:650}table.compare tr:last-child th,table.compare tr:last-child td{border-bottom:0}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.timeline li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative}.timeline .when{display:inline-block;background:var(--mint-soft);color:var(--pine2);font-weight:900;border-radius:999px;padding:6px 12px;font-size:13px;margin-bottom:14px}.timeline h3{margin:0 0 8px;color:var(--pine)}.timeline p{margin:0;color:var(--muted)}
+.founder{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.founder span{background:var(--mint-soft);color:var(--pine2);border-radius:999px;padding:9px 14px;font-weight:800;font-size:14px}
+@media(max-width:900px){.calc{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.timeline{grid-template-columns:1fr}.calc-form,.calc-out{padding:26px 22px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header><div class="wrap nav"><a class="logo" href="#"><span class="mark" aria-hidden="true">✓</span>Agenda Cheia</a><nav aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#preview">Preview</a><a href="#piloto">Piloto</a><a href="#privacidade">Privacidade</a><a href="#faq">Perguntas</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="#"><span class="mark" aria-hidden="true">✓</span>Agenda Cheia</a><nav aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#preview">Preview</a><a href="#calculadora">Calculadora</a><a href="#comparativo">Comparativo</a><a href="#piloto">Piloto</a><a href="#implantacao">Implantação</a><a href="#privacidade">Privacidade</a><a href="#faq">Perguntas</a></nav></div></header>
 <main id="conteudo" class="wrap">
 <div class="hero">
 <div>
@@ -101,12 +108,59 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 </div>
 </section>
 
-<section id="piloto">
-<div class="section-head"><div class="eyebrow">Piloto acompanhado</div><h2>Preço claro, medição honesta.</h2></div>
-<div class="price">
-<div class="price-main"><p class="small">Primeiras clínicas</p><div class="amount">R$ 997 em 2x<br>+ R$ 497/mês</div><p>Implantação em 2 parcelas de R$ 498,50, com a segunda só na entrada em operação. Mensalidade começa após funcionar. Sem fidelidade; cancelamento com 7 dias de aviso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20o%20piloto%20Agenda%20Cheia">Conversar sobre o piloto</a></div>
-<div class="card"><h3>O que está incluído</h3><ul class="clean"><li>1 unidade e 1 número de WhatsApp</li><li>Até 600 agendamentos/mês</li><li>Até 2 lembretes por agendamento</li><li>1 recuperação por falta</li><li>Avaliação só após atendimento e opt-in</li></ul><p class="small">Preço normal: R$ 1.997 de implantação + R$ 697/mês. Excedente de mensagens a custo, com relatório. Sem promessa de agenda cheia ou de um número fechado de recuperações.</p></div>
+
+<section id="calculadora" aria-labelledby="calc-title">
+<div class="section-head"><div class="eyebrow">Calculadora de faltas</div><h2 id="calc-title">Quanto vale um horário vago na sua clínica?</h2><p class="sub">Use os números da sua agenda. É aritmética de receita bruta para decidir se vale medir — não é promessa de recuperação nem de lucro.</p></div>
+<div class="calc">
+<form class="calc-form" id="calcForm">
+<div class="field"><label for="faltasSemana">Faltas por semana</label><input id="faltasSemana" name="faltas" type="number" inputmode="decimal" min="0" max="200" step="1" value="6"><p class="hint">Conte só quem não apareceu e não remarcou antes.</p></div>
+<div class="field"><label for="ticket">Valor médio do horário (R$)</label><input id="ticket" name="ticket" type="number" inputmode="decimal" min="0" max="100000" step="10" value="200"><p class="hint">Use o ticket do procedimento que ocuparia esse horário.</p></div>
+<div class="field"><label for="recuperacao">Cenário de recuperação para testar (%)</label><input id="recuperacao" name="recuperacao" type="number" inputmode="decimal" min="0" max="100" step="5" value="25"><p class="hint">Hipótese sua, para medir no piloto. Não é uma taxa garantida.</p></div>
+</form>
+<div class="calc-out" aria-live="polite">
+<h3>Leitura dos seus números</h3>
+<div class="calc-result"><span>Receita bruta em horários vagos por mês</span><strong id="calcVago">—</strong></div>
+<div class="calc-result"><span>Horários recuperados para cobrir os R$ 497/mês</span><strong id="calcSlots">—</strong></div>
+<div class="calc-result"><span>No cenário que você escolheu, receita bruta recuperada/mês</span><strong id="calcCenario">—</strong></div>
+<p class="calc-note">Receita bruta não é lucro: não desconta custo do procedimento, imposto nem tempo da equipe. E horário recuperado só vale se a vaga puder ser preenchida. O piloto mede isso com a sua agenda real por 30 dias.</p>
 </div>
+</div>
+</section>
+
+<section id="comparativo" aria-labelledby="compare-title">
+<div class="section-head"><div class="eyebrow">Comparativo honesto</div><h2 id="compare-title">Ferramenta sozinha ou piloto acompanhado?</h2><p class="sub">Plataforma self-service costuma custar menos por mês. O piloto cobra pelo que ela não faz por você: configurar, treinar, medir e corrigir com a sua recepção.</p></div>
+<div class="compare-wrap"><table class="compare">
+<thead><tr><th scope="col">Critério</th><th scope="col">DIY / self-service</th><th scope="col">Agenda Cheia — piloto assistido</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mensalidade</th><td>Em geral menor; mensagens da Meta à parte</td><td class="hl">R$ 497/mês no piloto, após funcionar; excedente a custo com relatório</td></tr>
+<tr><th scope="row">Quem configura</th><td>Você ou sua recepção, entre um atendimento e outro</td><td class="hl">Configuramos fluxo, textos e fila com você</td></tr>
+<tr><th scope="row">Textos e tom</th><td>Modelos genéricos que você adapta</td><td class="hl">Textos no tom da clínica, aprovados antes do uso</td></tr>
+<tr><th scope="row">Recepção</th><td>Aprende a ferramenta sozinha</td><td class="hl">Treinamento e painel de uma tarefa por vez</td></tr>
+<tr><th scope="row">Caso sensível</th><td>Depende de você configurar a regra certa</td><td class="hl">Regra fechada: humano assume, sem orientação clínica automática</td></tr>
+<tr><th scope="row">Prova de valor</th><td>Relatório da própria ferramenta</td><td class="hl">Baseline + relatório de 30 dias para decidir a continuidade</td></tr>
+<tr><th scope="row">Se não funcionar</th><td>Você cancela a ferramenta e perde o tempo investido</td><td class="hl">Sem fidelidade; se a implantação atrasar por nossa culpa, a segunda parcela não vence e a mensalidade não começa</td></tr>
+</tbody></table></div>
+<p class="small" style="margin-top:14px">Se sua equipe já domina automação e tem tempo para configurar, o DIY pode bastar. O piloto faz sentido quando falta tempo, não ferramenta.</p>
+</section>
+
+<section id="piloto">
+<div class="section-head"><div class="eyebrow">Piloto fundador · 3 primeiras clínicas</div><h2>Preço claro, medição honesta.</h2><p class="sub">Estamos abrindo o piloto para as 3 primeiras clínicas, com acompanhamento próximo porque a capacidade de implantação é limitada. Em troca do preço de validação, pedimos feedback direto e permissão para medir os números do processo. Sem depoimento inventado: a prova é o relatório de 30 dias da sua própria agenda.</p></div>
+<div class="price">
+<div class="price-main"><p class="small">Piloto fundador — 3 primeiras clínicas</p><div class="amount">R$ 997 em 2x<br>+ R$ 497/mês</div><p>Implantação em 2 parcelas de R$ 498,50, com a segunda só na entrada em operação. Mensalidade começa após funcionar. Sem fidelidade; cancelamento com 7 dias de aviso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20o%20piloto%20Agenda%20Cheia">Conversar sobre o piloto</a></div>
+<div class="card"><h3>O que está incluído</h3><ul class="clean"><li>1 unidade e 1 número de WhatsApp</li><li>Até 600 agendamentos/mês</li><li>Até 2 lembretes por agendamento</li><li>1 recuperação por falta</li><li>Avaliação só após atendimento e opt-in</li></ul><div class="founder"><span>Acompanhamento próximo</span><span>Feedback direto</span><span>Medição de 30 dias</span></div><p class="small">Preço normal: R$ 1.997 de implantação + R$ 697/mês. Excedente de mensagens a custo, com relatório. Sem promessa de agenda cheia ou de um número fechado de recuperações.</p></div>
+</div>
+</section>
+
+
+<section id="implantacao" aria-labelledby="timeline-title">
+<div class="section-head"><div class="eyebrow">Implantação em 7 dias</div><h2 id="timeline-title">Do sim ao funcionamento, sem virar a clínica de cabeça para baixo.</h2><p class="sub">Começamos com uma parte da agenda, não com tudo de uma vez. Nenhum texto é enviado sem aprovação da clínica.</p></div>
+<ol class="timeline">
+<li><span class="when">Dia 0–1</span><h3>Combinado e agenda</h3><p>Proposta aprovada, primeira parcela, responsável definido e agenda validada: nomes, telefones, horários e profissionais.</p></li>
+<li><span class="when">Dia 2–3</span><h3>WhatsApp e textos</h3><p>Número da clínica organizado, respostas rápidas e etiquetas prontas, textos escritos no tom da clínica e aprovados por você.</p></li>
+<li><span class="when">Dia 4–5</span><h3>Painel e treino</h3><p>Recepção treinada na fila de uma tarefa por vez e simulação com uma fatia real e controlada da agenda.</p></li>
+<li><span class="when">Dia 6–7</span><h3>Entrada em operação</h3><p>Go-live parcial, pausa testada, segunda parcela só aqui e mensalidade começando após funcionar.</p></li>
+<li><span class="when">30 dias</span><h3>Relatório e decisão</h3><p>Confirmações, remarcações, faltas, recuperações e pedidos fora do horário — comparados à baseline para você decidir continuar.</p></li>
+</ol>
 </section>
 
 <section id="privacidade">
@@ -119,6 +173,13 @@ details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:
 <details><summary>Vocês garantem menos faltas?</summary><p>Não garantimos resultado. Garantimos implantação acompanhada e medição de 30 dias com os números da clínica para decidir a continuidade.</p></details>
 <details><summary>Preciso trocar meu sistema de agenda?</summary><p>Não no piloto. Começamos com uma fonte de agenda combinada e simples, sem integrar prontuário ou sistema fechado.</p></details>
 <details><summary>O número continua sendo da clínica?</summary><p>Sim. Não pedimos senha e não usamos automação não oficial por QR. A rota oficial é combinada antes de qualquer conexão.</p></details>
+
+<details><summary>E se o paciente mandar áudio?</summary><p>Áudio não é interpretado automaticamente no piloto. A conversa é pausada para a equipe ouvir e responder — humano entra, como em qualquer caso fora do roteiro.</p></details>
+<details><summary>Integra com meu sistema de agenda ou prontuário?</summary><p>No piloto, não integramos prontuário nem sistema fechado. Trabalhamos com uma fonte de agenda simples e combinada. Integração só depois, com escopo e preço próprios, se o piloto provar valor.</p></details>
+<details><summary>Funciona fora do horário e no fim de semana?</summary><p>O pedido do paciente fica registrado e organizado para a equipe responder no próximo expediente, com mensagem clara de que a clínica está fora do horário. Não prometemos atendimento humano 24 horas.</p></details>
+<details><summary>Quem opera no dia a dia?</summary><p>A recepção da clínica, com uma fila simples de conferir, enviar e registrar resposta. Nós acompanhamos a implantação, revisamos pendências no início e ajustamos os textos com você.</p></details>
+<details><summary>Quando entra a API oficial do WhatsApp?</summary><p>Quando fizer sentido e houver clínica pagante para financiar provedor e mensagens: volume alto, fila inconsistente ou pedido de automação real. Só rota oficial, com coexistência confirmada por escrito — nunca automação não oficial por QR.</p></details>
+<details><summary>Como ficam LGPD e o “SAIR” do paciente?</summary><p>Coletamos só nome, telefone, data, hora, profissional e status. Nada de prontuário, exame ou diagnóstico. Quem responder SAIR sai do fluxo na hora, avaliação só após atendimento com opt-in, e exportação ou exclusão seguem o contrato.</p></details>
 </section>
 
 <section><div class="final"><h2>Quer ver funcionando com a cara da sua clínica?</h2><p>Peça uma demonstração curta. Mostramos confirmação, remarcação, caso sensível e relatório sem compromisso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Agenda%20Cheia">Pedir demonstração por email</a></div></section>
@@ -154,6 +215,26 @@ function choose(key){var out=outcomes[key];out.chat.forEach(function(m){bubble(m
 tabs.forEach(function(t){t.addEventListener('click',function(){start(t.dataset.scenario);});});
 document.getElementById('previewReset').addEventListener('click',function(){start(current);});
 start('confirmar');
+})();
+</script>
+
+<script>
+(function(){
+var faltas=document.getElementById('faltasSemana'),ticket=document.getElementById('ticket'),rec=document.getElementById('recuperacao');
+if(!faltas||!ticket||!rec)return;
+var vago=document.getElementById('calcVago'),slots=document.getElementById('calcSlots'),cenario=document.getElementById('calcCenario');
+var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+function num(el){var v=parseFloat(String(el.value).replace(',','.'));return isFinite(v)&&v>0?v:0;}
+function update(){
+var f=num(faltas),t=num(ticket),r=Math.min(num(rec),100)/100;
+var mensal=f*4.33*t;
+vago.textContent=brl.format(mensal);
+slots.textContent=t>0?(497/t).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+' horários':'—';
+cenario.textContent=brl.format(mensal*r);
+}
+[faltas,ticket,rec].forEach(function(el){el.addEventListener('input',update);});
+document.getElementById('calcForm').addEventListener('submit',function(e){e.preventDefault();});
+update();
 })();
 </script>
 </body>
