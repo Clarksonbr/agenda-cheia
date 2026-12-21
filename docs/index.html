@@ -254,6 +254,49 @@ section[id]{scroll-margin-top:104px}
  header nav a{padding-inline:3px;font-size:12.5px}
 }
 @media(prefers-reduced-motion:reduce){.nav,.nav-cta,.nav-cta:after,.logo-mark{transition:none}}
+
+/* Página compacta: essencial visível, detalhe sob demanda */
+section{padding:34px 0}.section-head{margin-bottom:18px}.section-head .sub{font-size:16.5px}
+.hero{padding:40px 0 30px;gap:34px}.lead{font-size:18px}.actions{margin-top:22px}.trust{margin-top:16px}
+.chat{min-height:auto;padding:16px}.bubble{padding:11px 14px;margin-bottom:9px}.quick{margin-bottom:10px}.status{padding:11px 13px}
+.mini-moments{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini-moment{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.mini-moment .when{display:inline-block;background:var(--mint-soft);color:var(--pine2);font-weight:900;border-radius:999px;padding:4px 10px;font-size:12.5px;margin-bottom:10px}
+.mini-moment h3{margin:0 0 6px;color:var(--pine);font-size:18px;line-height:1.25}.mini-moment p{margin:0;color:var(--muted);font-size:15px}
+.preview{padding:26px}.preview .sub{max-width:760px}.scenario-tabs{margin:16px 0}.scenario-tabs button{min-height:44px;padding:9px 14px}
+.preview-card{min-height:0;padding:17px}.preview-chat{min-height:168px;padding:14px}.preview-actions button{min-height:46px}.preview-note{margin-top:12px}
+.calc-form,.calc-out{padding:24px}.field{margin-bottom:13px}.field input{min-height:52px}.calc-result{padding:11px 0}.calc-result strong{font-size:clamp(26px,3.4vw,34px)}
+.price-main,.price .card{padding:26px}.amount{font-size:clamp(34px,4.4vw,46px)}
+.proof-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.proof-strip div{background:var(--mint-soft);border-radius:16px;padding:13px 14px;color:var(--muted);font-size:14px}
+.proof-strip strong{display:block;color:var(--pine);font-size:15.5px}
+.detail-stack{display:grid;gap:10px}.detail-stack details{margin:0;padding:4px 20px}
+.detail-stack summary,.faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none}
+.detail-stack summary::-webkit-details-marker,.faq-list summary::-webkit-details-marker{display:none}
+.detail-stack summary:after,.faq-list summary:after{content:"+";flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--mint-soft);color:var(--pine2);font-size:20px;line-height:1}
+.detail-stack details[open] summary:after,.faq-list details[open] summary:after{content:"−"}
+.detail-body{padding:2px 0 18px;color:var(--muted)}.detail-body p{margin:8px 0}.detail-body ul{margin:10px 0;padding-left:20px}.detail-body li{margin:6px 0}
+.detail-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.faq-list details{margin-bottom:9px;padding:3px 18px}
+.final{padding:34px}.final p{margin-bottom:20px}
+@media(max-width:900px){.mini-moments{grid-template-columns:1fr}.detail-cols{grid-template-columns:1fr}}
+@media(max-width:640px){
+ section{padding:26px 0}.hero{padding:28px 0 22px;gap:22px}h1{font-size:clamp(35px,10.5vw,44px)}
+ .lead{font-size:17px;line-height:1.5}.moment-time{margin-bottom:12px}.actions{gap:8px;margin-top:18px}
+ .actions .cta{min-height:52px;padding:13px 16px}.actions .cta.secondary{min-height:48px}
+ .trust{gap:7px}.trust span{padding:7px 10px;font-size:12.5px}
+ .phone{padding:12px;border-radius:24px}.chat{padding:13px;border-radius:18px}.bubble{font-size:15.5px}
+ .section-head{margin-bottom:14px}h2{font-size:clamp(27px,7.6vw,34px)}.section-head .sub{font-size:16px}
+ .mini-moment{padding:16px}.preview{padding:20px 16px;border-radius:24px}
+ .scenario-tabs{gap:7px}.scenario-tabs button{flex:1 1 30%;min-height:44px;padding:8px 6px;font-size:13.5px}
+ .preview-grid{gap:12px}.preview-card{padding:15px}.preview-chat{min-height:142px;padding:12px}
+ .preview-actions button{flex:1 1 30%;min-height:46px;padding:9px 7px;font-size:14px}
+ .calc{gap:12px}.calc-form,.calc-out{padding:20px}.field input{min-height:52px}
+ .price{gap:12px}.price-main,.price .card{padding:22px}.proof-strip{grid-template-columns:1fr;gap:8px}
+ .detail-stack details{padding-inline:16px}.faq-list details{padding-inline:15px}
+ .detail-stack summary,.faq-list summary{min-height:50px}
+ .final{padding:28px 20px}footer{padding:22px 0 30px}
+}
 </style>
 </head>
 <body>
@@ -265,9 +308,9 @@ section[id]{scroll-margin-top:104px}
 <div class="eyebrow">Serenda · serenidade e agenda para estética, odonto e clínicas pequenas</div>
 <div class="moment-time"><i aria-hidden="true"></i>18h42 · fim do expediente</div>
 <h1>São 18h42. A recepção fechou. <em>Três pacientes ainda esperam resposta.</em></h1>
-<p class="lead">A Serenda organiza esse fim de dia com calma: confirmação e recuperação de horários pelo WhatsApp, remarcação assistida e pedido fora do horário registrado para a fila da manhã. Piloto assistido, sem prometer humano 24 horas — a equipe entra quando o paciente pede, em caso sensível ou fora do roteiro.</p>
-<div class="actions"><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos com o nome da sua clínica</a><a class="cta secondary" href="#preview">Testar o preview</a></div><p class="small" style="margin-top:12px">Sem compromisso. Mostramos o fluxo com o nome da sua clínica e você decide se faz sentido medir por 30 dias.</p>
-<div class="trust" aria-label="Compromissos"><span>Textos aprovados pela clínica</span><span>Sem orientação clínica automática</span><span>Sem promessa de resultado</span><span>Sem trocar seu sistema</span></div>
+<p class="lead">Confirmação, remarcação assistida e recuperação de faltas pelo WhatsApp. Fora do horário, o pedido fica registrado para a manhã — sem prometer humano 24 horas.</p>
+<div class="actions"><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos com o nome da sua clínica</a><a class="cta secondary" href="#preview">Testar o preview</a></div><p class="small" style="margin-top:12px">Sem compromisso. Você decide se faz sentido medir por 30 dias.</p>
+<div class="trust" aria-label="Compromissos"><span>Textos aprovados pela clínica</span><span>Sem orientação clínica automática</span><span>Sem promessa de resultado</span></div>
 </div>
 <div class="phone" aria-label="Exemplo ilustrativo de conversa no WhatsApp">
 <div class="phone-top"><span>Clínica Exemplo</span><span>18h42 · WhatsApp</span></div>
@@ -280,52 +323,20 @@ section[id]{scroll-margin-top:104px}
 </div>
 </div>
 
-<section id="antes-depois" aria-labelledby="ba-title">
-<div class="before-after">
-<div class="section-head"><div class="eyebrow">A mesma mensagem, dois fins de dia</div><h2 id="ba-title">Antes, ela espera. Com a Serenda, ela fica registrada.</h2><p class="sub">Paciente fictícia pedindo remarcação fora do horário. Alterne e veja o que muda para ela e para a recepção na manhã seguinte.</p></div>
-<div class="ba-tabs" role="group" aria-label="Comparar antes e com a Serenda">
-<button type="button" data-ba="antes" aria-pressed="true">Antes</button>
-<button type="button" data-ba="serenda" aria-pressed="false">Com a Serenda</button>
-</div>
-<div class="ba-grid">
-<div class="ba-card"><h3>WhatsApp da paciente</h3><p class="meta" id="baChatMeta">18h42 · clínica fechada</p><div class="ba-chat" id="baChat" aria-live="polite"></div></div>
-<div class="ba-card"><h3>Na recepção, de manhã</h3><p class="meta" id="baPanelMeta">O que a equipe encontra ao abrir</p><ul class="ba-list" id="baPanel" aria-live="polite"></ul></div>
-</div>
-<p class="ba-note">Demonstração fictícia do piloto assistido. A Serenda registra e organiza; quem confirma a nova vaga é a recepção. Sem promessa de atendimento humano 24 horas.</p>
-</div>
-</section>
-
 <section id="como-funciona" aria-labelledby="moments-title">
-<div class="section-head"><div class="eyebrow">Três momentos da agenda</div><h2 id="moments-title">Onde um horário se perde — ou volta.</h2><p class="sub">Nada de lista infinita de recursos. A Serenda cuida de três cenas que se repetem toda semana, com a clínica decidindo horário, preço e conduta.</p></div>
-<div class="moments">
-<article class="moment"><span class="when">Véspera · 16h</span><h3>A confirmação que evita a cadeira vazia</h3><p>Lembrete claro, no tom aprovado pela clínica, com resposta simples: confirmar, remarcar ou falar com a equipe. Quem não responde aparece na fila, não some na conversa.</p><p class="decide">Recepção decide: remarcações e quem não respondeu.</p></article>
-<article class="moment"><span class="when">Faltou · 10h20</span><h3>A falta que ainda pode virar encaixe</h3><p>Quem não apareceu recebe uma chance de remarcar, sem insistência. A vaga que abrir fica visível para a equipe oferecer a quem espera.</p><p class="decide">Recepção decide: para quem a vaga vai.</p></article>
-<article class="moment"><span class="when">Fora do horário · 18h42</span><h3>O pedido que não amanhece esquecido</h3><p>Fora do expediente, o pedido e a preferência do paciente ficam registrados com mensagem clara de retorno no próximo dia útil.</p><p class="decide">Recepção decide: confirma dia e horário de manhã.</p></article>
+<div class="section-head"><div class="eyebrow">Como funciona</div><h2 id="moments-title">Três momentos. Uma fila calma.</h2></div>
+<div class="mini-moments">
+<article class="mini-moment"><span class="when">Véspera</span><h3>Confirma</h3><p>Lembrete aprovado pela clínica: confirmar, remarcar ou falar com a equipe.</p></article>
+<article class="mini-moment"><span class="when">Faltou</span><h3>Recupera</h3><p>Quem não apareceu recebe uma chance de remarcar, sem insistência.</p></article>
+<article class="mini-moment"><span class="when">Fora do horário</span><h3>Registra</h3><p>Pedido e preferência ficam na fila da manhã. A recepção confirma a vaga.</p></article>
 </div>
-</section>
-
-<section>
-<div class="split">
-<div class="panel dark"><div class="eyebrow">Controle da clínica</div><h2>Você mantém a chave da agenda.</h2><ul class="clean"><li>Textos aprovados por você antes do uso</li><li>Pausa imediata quando algo parecer errado</li><li>Humano assume caso sensível ou fora do roteiro</li><li>Remarcação só com confirmação da recepção</li><li>Número continua da clínica, sem senha e sem QR não oficial</li><li>Só dados mínimos da agenda, sem prontuário</li></ul></div>
-<div class="panel light"><div class="eyebrow">Para a recepção</div><h2>Uma tarefa por vez.</h2><p class="sub">Painel em português claro, botões grandes e ajuda nomeada: “Não sei o que fazer”. A pessoa confere, envia ou registra a resposta sem precisar decorar o sistema.</p><ul class="clean"><li>Conferir → enviar → registrar resposta</li><li>Desfazer após ação</li><li>Confirmação antes de cancelar ou marcar falta</li></ul></div>
-</div>
-</section>
-
-
-<section id="para-quem" aria-labelledby="fit-title">
-<div class="section-head"><div class="eyebrow">Para quem faz sentido</div><h2 id="fit-title">Nem toda clínica precisa. A sua, talvez.</h2><p class="sub">Preferimos desqualificar rápido a vender para quem não vai recuperar o investimento.</p></div>
-<div class="fit">
-<article class="card"><h3>Faz sentido se…</h3><ul class="clean"><li>Há faltas ou remarcações toda semana</li><li>Um horário vago vale o bastante para doer</li><li>A recepção perde tempo confirmando um por um</li><li>Pacientes já chamam a clínica pelo WhatsApp</li></ul></article>
-<article class="card"><h3>Provavelmente não, se…</h3><ul class="clean no"><li>A agenda é pequena e as faltas são raras</li><li>Você quer um robô respondendo tudo sozinho</li><li>Precisa integrar prontuário já no primeiro mês</li><li>Não há ninguém para aprovar textos e decidir exceções</li></ul></article>
-</div>
-<div class="report"><div class="eyebrow">Prova sem depoimento inventado</div><h3 style="color:var(--pine);font-size:24px;margin:8px 0">O que você recebe ao fim de 30 dias</h3><p class="sub">Comparamos o piloto à baseline das 4 semanas anteriores, com os mesmos critérios combinados antes de começar. Se os números não justificarem a mensalidade, você cancela sem fidelidade. O que não prometemos: agenda cheia, número fechado de recuperações ou lucro — receita bruta associada não é lucro.</p><div class="report-grid"><div><strong>Confirmações</strong><span>quantos responderam e quantos confirmaram</span></div><div><strong>Remarcações</strong><span>pedidos organizados e vagas reaproveitadas</span></div><div><strong>Faltas e recuperações</strong><span>quem faltou, quem voltou e receita bruta associada</span></div><div><strong>Exceções humanas</strong><span>casos sensíveis e pedidos fora do horário</span></div></div></div>
 </section>
 
 <section id="preview" aria-labelledby="preview-title">
 <div class="preview">
 <div class="eyebrow">Preview interativo</div>
 <h2 id="preview-title">Veja o fluxo dos dois lados.</h2>
-<p class="sub">Demonstração fictícia, sem dados reais e sem envio de verdade. Escolha um cenário e toque nos botões como paciente. O painel da recepção muda ao lado — humano só quando solicitado, em caso sensível ou fora do roteiro.</p>
+<p class="sub">Demonstração fictícia, sem envio real. Toque como paciente e veja a recepção ao lado.</p>
 <div class="scenario-tabs" role="group" aria-label="Cenários da demonstração">
 <button type="button" data-scenario="confirmar" aria-pressed="true">Confirmar</button>
 <button type="button" data-scenario="remarcar" aria-pressed="false">Remarcar</button>
@@ -345,119 +356,71 @@ section[id]{scroll-margin-top:104px}
 </div>
 </div>
 <button class="preview-reset" type="button" id="previewReset">Reiniciar demonstração</button>
-<p class="preview-note">No piloto real, os textos são aprovados pela clínica e a rota oficial do WhatsApp é combinada antes de qualquer conexão. Este preview não prova aprovação da Meta nem resultado comercial.</p>
+<p class="preview-note">Textos aprovados pela clínica. Este preview não prova aprovação da Meta nem resultado comercial.</p>
 </div>
 </section>
 
 
 <section id="calculadora" aria-labelledby="calc-title">
-<div class="section-head"><div class="eyebrow">Calculadora de faltas</div><h2 id="calc-title">Quanto vale um horário vago na sua clínica?</h2><p class="sub">Use os números da sua agenda. É aritmética de receita bruta para decidir se vale medir — não é promessa de recuperação nem de lucro.</p></div>
+<div class="section-head"><div class="eyebrow">Calculadora de faltas</div><h2 id="calc-title">Quanto vale um horário vago na sua clínica?</h2><p class="sub">Receita bruta para decidir se vale medir — não é promessa de recuperação nem de lucro.</p></div>
 <div class="calc">
 <form class="calc-form" id="calcForm">
-<div class="field"><label for="faltasSemana">Faltas por semana</label><input id="faltasSemana" name="faltas" type="number" inputmode="decimal" min="0" max="200" step="1" value="6"><p class="hint">Conte só quem não apareceu e não remarcou antes.</p></div>
-<div class="field"><label for="ticket">Valor médio do horário (R$)</label><input id="ticket" name="ticket" type="number" inputmode="decimal" min="0" max="100000" step="10" value="200"><p class="hint">Use o ticket do procedimento que ocuparia esse horário.</p></div>
-<div class="field"><label for="recuperacao">Cenário de recuperação para testar (%)</label><input id="recuperacao" name="recuperacao" type="number" inputmode="decimal" min="0" max="100" step="5" value="25"><p class="hint">Hipótese sua, para medir no piloto. Não é uma taxa garantida.</p></div>
-<p class="hint">O resultado atualiza enquanto você digita.</p></form><noscript><p class="hint">Exemplo sem JavaScript: 6 faltas/semana × R$ 200 ≈ R$ 5.196/mês em horários vagos.</p></noscript>
+<div class="field"><label for="faltasSemana">Faltas por semana</label><input id="faltasSemana" name="faltas" type="number" inputmode="decimal" min="0" max="200" step="1" value="6"></div>
+<div class="field"><label for="ticket">Valor médio do horário (R$)</label><input id="ticket" name="ticket" type="number" inputmode="decimal" min="0" max="100000" step="10" value="200"></div>
+<div class="field"><label for="recuperacao">Cenário de recuperação para testar (%)</label><input id="recuperacao" name="recuperacao" type="number" inputmode="decimal" min="0" max="100" step="5" value="25"><p class="hint">Hipótese sua. Não é taxa garantida.</p></div>
+</form><noscript><p class="hint">Exemplo sem JavaScript: 6 faltas/semana × R$ 200 ≈ R$ 5.196/mês em horários vagos.</p></noscript>
 <div class="calc-out">
 <h3>Leitura dos seus números</h3>
 <div class="calc-result"><span>Receita bruta em horários vagos por mês</span><strong id="calcVago">R$ 5.196</strong></div>
 <div class="calc-result"><span>Horários recuperados para cobrir os R$ 497/mês</span><strong id="calcSlots">2,5 horários</strong></div>
 <div class="calc-result"><span>No cenário que você escolheu, receita bruta recuperada/mês</span><strong id="calcCenario">R$ 1.299</strong></div>
-<p class="calc-note">Receita bruta não é lucro: não desconta custo do procedimento, imposto nem tempo da equipe. E horário recuperado só vale se a vaga puder ser preenchida. O piloto mede isso com a sua agenda real por 30 dias.</p>
+<p class="calc-note">Receita bruta não é lucro. O piloto mede o efeito real por 30 dias.</p>
 </div>
 </div>
-</section>
-
-<section id="comparativo" aria-labelledby="compare-title">
-<div class="section-head"><div class="eyebrow">Comparativo honesto</div><h2 id="compare-title">Ferramenta sozinha ou piloto acompanhado?</h2><p class="sub">Plataforma self-service costuma custar menos por mês. O piloto cobra pelo que ela não faz por você: configurar, treinar, medir e corrigir com a sua recepção.</p></div>
-<div class="compare-wrap"><table class="compare"><caption class="sr-only">Comparativo entre ferramenta self-service e piloto assistido Serenda</caption>
-<thead><tr><th scope="col">Critério</th><th scope="col">DIY / self-service</th><th scope="col">Serenda — piloto assistido</th></tr></thead>
-<tbody>
-<tr><th scope="row">Mensalidade</th><td data-label="DIY / self-service">Em geral menor; mensagens da Meta à parte</td><td class="hl" data-label="Serenda — piloto assistido">R$ 497/mês no piloto, após funcionar; excedente a custo com relatório</td></tr>
-<tr><th scope="row">Quem configura</th><td data-label="DIY / self-service">Você ou sua recepção, entre um atendimento e outro</td><td class="hl" data-label="Serenda — piloto assistido">Configuramos fluxo, textos e fila com você</td></tr>
-<tr><th scope="row">Textos e tom</th><td data-label="DIY / self-service">Modelos genéricos que você adapta</td><td class="hl" data-label="Serenda — piloto assistido">Textos no tom da clínica, aprovados antes do uso</td></tr>
-<tr><th scope="row">Recepção</th><td data-label="DIY / self-service">Aprende a ferramenta sozinha</td><td class="hl" data-label="Serenda — piloto assistido">Treinamento e painel de uma tarefa por vez</td></tr>
-<tr><th scope="row">Caso sensível</th><td data-label="DIY / self-service">Depende de você configurar a regra certa</td><td class="hl" data-label="Serenda — piloto assistido">Regra fechada: humano assume, sem orientação clínica automática</td></tr>
-<tr><th scope="row">Prova de valor</th><td data-label="DIY / self-service">Relatório da própria ferramenta</td><td class="hl" data-label="Serenda — piloto assistido">Baseline + relatório de 30 dias para decidir a continuidade</td></tr>
-<tr><th scope="row">Se não funcionar</th><td data-label="DIY / self-service">Você cancela a ferramenta e perde o tempo investido</td><td class="hl" data-label="Serenda — piloto assistido">Sem fidelidade; se a implantação atrasar por nossa culpa, a segunda parcela não vence e a mensalidade não começa</td></tr>
-</tbody></table></div>
-<p class="small" style="margin-top:14px">Se sua equipe já domina automação e tem tempo para configurar, o DIY pode bastar. O piloto faz sentido quando falta tempo, não ferramenta.</p>
 </section>
 
 <section id="piloto">
-<div class="section-head"><div class="eyebrow">Piloto fundador · 3 primeiras clínicas</div><h2>Preço claro, medição honesta.</h2><p class="sub">Estamos abrindo o piloto para as 3 primeiras clínicas, com acompanhamento próximo porque a capacidade de implantação é limitada. Em troca do preço de validação, pedimos feedback direto e permissão para medir os números do processo. Sem depoimento inventado: a prova é o relatório de 30 dias da sua própria agenda.</p></div>
+<div class="section-head"><div class="eyebrow">Piloto fundador · 3 primeiras clínicas</div><h2>Preço claro, medição honesta.</h2><p class="sub">Para as 3 primeiras clínicas, com acompanhamento próximo, feedback direto e medição dos números do processo.</p></div>
 <div class="price">
 <div class="price-main"><p class="small">Piloto fundador — 3 primeiras clínicas</p><div class="amount">R$ 997 em 2x<br>+ R$ 497/mês</div><p>Implantação em 2 parcelas de R$ 498,50, com a segunda só na entrada em operação. Mensalidade começa após funcionar. Sem fidelidade; cancelamento com 7 dias de aviso.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20conhecer%20o%20piloto%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AFaltas%20por%20semana%20(aprox.)%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos com o nome da sua clínica</a><p class="small">Primeiro passo é uma conversa de 15 minutos, não um contrato.</p></div>
 <div class="card"><h3>O que está incluído</h3><ul class="clean"><li>1 unidade e 1 número de WhatsApp</li><li>Até 600 agendamentos/mês</li><li>Até 2 lembretes por agendamento</li><li>1 recuperação por falta</li><li>Avaliação só após atendimento e opt-in</li></ul><div class="founder"><span>Acompanhamento próximo</span><span>Feedback direto</span><span>Medição de 30 dias</span></div><p class="small">Preço normal: R$ 1.997 de implantação + R$ 697/mês. Excedente de mensagens a custo, com relatório. Sem promessa de resultado ou de um número fechado de recuperações.</p></div>
 </div>
+<div class="proof-strip" aria-label="Como o piloto prova valor">
+<div><strong>Baseline de 4 semanas</strong>Faltas, remarcações e ticket de hoje.</div>
+<div><strong>Relatório em 30 dias</strong>Mesmos critérios, combinados antes.</div>
+<div><strong>Sem promessa de resultado</strong>Sem depoimento inventado. Continua só se os números justificarem.</div>
+</div>
 </section>
 
-
-<section id="implantacao" aria-labelledby="timeline-title">
-<div class="section-head"><div class="eyebrow">Implantação em 7 dias</div><h2 id="timeline-title">Do sim ao funcionamento, sem virar a clínica de cabeça para baixo.</h2><p class="sub">Começamos com uma parte da agenda, não com tudo de uma vez. Nenhum texto é enviado sem aprovação da clínica.</p></div>
-<ol class="timeline">
-<li><span class="when">Dia 0–1</span><h3>Combinado e agenda</h3><p>Proposta aprovada, primeira parcela, responsável definido e agenda validada: nomes, telefones, horários e profissionais.</p></li>
-<li><span class="when">Dia 2–3</span><h3>WhatsApp e textos</h3><p>Número da clínica organizado, respostas rápidas e etiquetas prontas, textos escritos no tom da clínica e aprovados por você.</p></li>
-<li><span class="when">Dia 4–5</span><h3>Painel e treino</h3><p>Recepção treinada na fila de uma tarefa por vez e simulação com uma fatia real e controlada da agenda.</p></li>
-<li><span class="when">Dia 6–7</span><h3>Entrada em operação</h3><p>Go-live parcial, pausa testada, segunda parcela só aqui e mensalidade começando após funcionar.</p></li>
-<li><span class="when">30 dias</span><h3>Relatório e decisão</h3><p>Confirmações, remarcações, faltas, recuperações e pedidos fora do horário — comparados à baseline para você decidir continuar.</p></li>
-</ol>
-</section>
-
-<section id="privacidade">
-<div class="section-head"><div class="eyebrow">Privacidade</div><h2>Só os dados necessários para a agenda.</h2><p class="sub">Nome, telefone, data, hora, profissional e status. Não coletamos prontuário, exames, prescrições ou diagnóstico. A clínica aprova os textos antes do uso e pode pedir exportação ou exclusão dos dados conforme o contrato.</p></div>
+<section id="detalhes" aria-labelledby="details-title">
+<div class="section-head"><div class="eyebrow">Detalhes, sem rolagem infinita</div><h2 id="details-title">Controle, implantação e limites.</h2><p class="sub">Abra só o que importa para a sua decisão.</p></div>
+<div class="detail-stack">
+<details><summary>Você mantém a chave da agenda</summary><div class="detail-body"><div class="detail-cols"><ul><li>Textos aprovados antes do uso</li><li>Pausa imediata se algo parecer errado</li><li>Remarcação só com confirmação da recepção</li></ul><ul><li>Humano em caso sensível ou fora do roteiro</li><li>Número da clínica, sem senha e sem QR não oficial</li><li>Recepção com uma tarefa por vez: conferir → enviar → registrar</li></ul></div></div></details>
+<details><summary>Para quem faz sentido — e para quem não</summary><div class="detail-body"><div class="detail-cols"><p><strong>Faz sentido se</strong> há faltas toda semana, horário vago custa caro e a recepção perde tempo confirmando um por um.</p><p><strong>Provavelmente não</strong> se a agenda é pequena, as faltas são raras, você quer robô respondendo tudo ou precisa integrar prontuário já no primeiro mês.</p></div></div></details>
+<details><summary>Implantação em 7 dias</summary><div class="detail-body"><ul><li><strong>Dia 0–1:</strong> combinado, responsável e agenda validada.</li><li><strong>Dia 2–3:</strong> WhatsApp organizado e textos aprovados.</li><li><strong>Dia 4–5:</strong> painel, treino da recepção e simulação controlada.</li><li><strong>Dia 6–7:</strong> entrada por uma parte da agenda; segunda parcela só aqui.</li><li><strong>30 dias:</strong> relatório contra a baseline e decisão de continuar.</li></ul></div></details>
+<details><summary>Por que não só uma ferramenta barata?</summary><div class="detail-body"><p>Se sua equipe já domina automação e tem tempo para configurar, uma ferramenta self-service pode bastar — e costuma custar menos.</p><p>O piloto cobra por implantação, textos no tom da clínica, treino, fila de exceções e medição. Não pelo disparo da mensagem.</p></div></details>
+<details><summary>Privacidade e dados mínimos</summary><div class="detail-body"><p>Nome, telefone, data, hora, profissional e status. Sem prontuário, exames, prescrições ou diagnóstico. Quem responder SAIR sai do fluxo; exportação e exclusão seguem o contrato.</p></div></details>
+</div>
 </section>
 
 <section id="faq">
 <div class="section-head"><div class="eyebrow">Perguntas frequentes</div><h2>Antes de decidir</h2></div>
-<details><summary>Isso substitui minha recepção?</summary><p>Não. O fluxo cuida do repetitivo e organizado. Remarcação, caso sensível, urgência e qualquer coisa fora do roteiro vão para a equipe.</p></details>
-<details><summary>Vocês garantem menos faltas?</summary><p>Não garantimos resultado. Garantimos implantação acompanhada e medição de 30 dias com os números da clínica para decidir a continuidade.</p></details>
-<details><summary>Preciso trocar meu sistema de agenda?</summary><p>Não no piloto. Começamos com uma fonte de agenda combinada e simples, sem integrar prontuário ou sistema fechado.</p></details>
-<details><summary>O número continua sendo da clínica?</summary><p>Sim. Não pedimos senha e não usamos automação não oficial por QR. A rota oficial é combinada antes de qualquer conexão.</p></details>
-
-<details><summary>E se o paciente mandar áudio?</summary><p>Áudio não é interpretado automaticamente no piloto. A conversa é pausada para a equipe ouvir e responder — humano entra, como em qualquer caso fora do roteiro.</p></details>
-<details><summary>Integra com meu sistema de agenda ou prontuário?</summary><p>No piloto, não integramos prontuário nem sistema fechado. Trabalhamos com uma fonte de agenda simples e combinada. Integração só depois, com escopo e preço próprios, se o piloto provar valor.</p></details>
-<details><summary>Funciona fora do horário e no fim de semana?</summary><p>O pedido do paciente fica registrado e organizado para a equipe responder no próximo expediente, com mensagem clara de que a clínica está fora do horário. Não prometemos atendimento humano 24 horas.</p></details>
-<details><summary>Quem opera no dia a dia?</summary><p>A recepção da clínica, com uma fila simples de conferir, enviar e registrar resposta. Nós acompanhamos a implantação, revisamos pendências no início e ajustamos os textos com você.</p></details>
-<details><summary>Quando entra a API oficial do WhatsApp?</summary><p>Quando fizer sentido e houver clínica pagante para financiar provedor e mensagens: volume alto, fila inconsistente ou pedido de automação real. Só rota oficial, com coexistência confirmada por escrito — nunca automação não oficial por QR.</p></details>
-<details><summary>Como ficam LGPD e o “SAIR” do paciente?</summary><p>Coletamos só nome, telefone, data, hora, profissional e status. Nada de prontuário, exame ou diagnóstico. Quem responder SAIR sai do fluxo na hora, avaliação só após atendimento com opt-in, e exportação ou exclusão seguem o contrato.</p></details>
-
-<details><summary>Já tenho sistema de agenda. Preciso trocar?</summary><p>Não. O piloto usa uma fonte de agenda simples e combinada, sem substituir seu sistema. Se depois fizer sentido integrar, isso vira escopo separado.</p></details>
-<details><summary>Minha recepção vai resistir a mais uma ferramenta?</summary><p>Por isso o painel mostra uma tarefa por vez, com conferir, enviar e registrar resposta. Começamos por uma parte da agenda, treinamos a equipe e ajustamos o que travar na primeira semana.</p></details>
-<details><summary>E paciente mais velho, que não usa botão?</summary><p>Ele pode responder em texto simples, como “sim” ou “preciso remarcar”. Se a resposta sair do roteiro, a conversa vai para a equipe — ninguém fica preso falando com robô.</p></details>
-<details><summary>Por que não começar só com lembrete automático barato?</summary><p>Se lembrete sozinho resolve seu problema, comece por ele. O piloto cobra por implantação, textos aprovados, fila de exceções, treino e medição — não pelo disparo da mensagem.</p></details>
+<div class="faq-list">
+<details><summary>Isso substitui minha recepção?</summary><p>Não. O fluxo organiza o repetitivo. Remarcação, caso sensível, urgência e fora do roteiro vão para a equipe.</p></details>
+<details><summary>Vocês garantem menos faltas?</summary><p>Não. Garantimos implantação acompanhada e medição de 30 dias contra a baseline para decidir a continuidade.</p></details>
+<details><summary>Preciso trocar meu sistema de agenda?</summary><p>Não no piloto. Usamos uma fonte de agenda simples e combinada, sem integrar prontuário ou sistema fechado.</p></details>
+<details><summary>O número continua sendo da clínica?</summary><p>Sim. Sem senha e sem automação não oficial por QR. A rota oficial é combinada antes de qualquer conexão.</p></details>
+<details><summary>Funciona fora do horário?</summary><p>O pedido fica registrado para o próximo expediente, com retorno claro ao paciente. Não prometemos humano 24 horas.</p></details>
+<details><summary>E áudio ou paciente que não usa botão?</summary><p>Ele pode responder em texto simples. Áudio e qualquer resposta fora do roteiro pausam o fluxo para a equipe assumir.</p></details>
+<details><summary>Quem opera no dia a dia?</summary><p>A recepção, numa fila de uma tarefa por vez. Nós implantamos, treinamos e ajustamos os textos com você.</p></details>
+<details><summary>Quando entra a API oficial do WhatsApp?</summary><p>Quando houver clínica pagante e volume que justifique provedor e mensagens. Só rota oficial, com coexistência confirmada por escrito.</p></details>
+</div>
 </section>
 
-<section><div class="final"><div class="eyebrow" style="color:#d9c493">Próximo passo</div><h2>Veja com o nome da sua clínica. Depois, decida com números.</h2><p>Sem compromisso e sem trocar seu sistema. Se a demo não fizer sentido para a sua agenda, paramos ali.</p><ol class="close-timeline"><li><strong>1 · Demo de 15 minutos</strong><span>Confirmação, remarcação, caso sensível e relatório, com o nome da sua clínica.</span></li><li><strong>2 · Baseline de 4 semanas</strong><span>Agendados, faltas, ticket e lembretes de hoje, antes de mudar qualquer coisa.</span></li><li><strong>3 · Implantação em 7 dias</strong><span>Textos aprovados, recepção treinada e entrada por uma parte da agenda.</span></li><li><strong>4 · Decisão em 30 dias</strong><span>Relatório comparado à baseline. Continua só se os números justificarem.</span></li></ol><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos com o nome da sua clínica</a></div></section>
+<section><div class="final"><div class="eyebrow" style="color:#d9c493">Próximo passo</div><h2>Veja com o nome da sua clínica.</h2><p>15 minutos, sem compromisso e sem trocar seu sistema. Se não fizer sentido, paramos ali.</p><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos</a></div></section>
 </main>
 <div class="mobile-cta"><a href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min com o nome da sua clínica</a></div>
 <footer class="wrap"><span class="footer-brand"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Serenda" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="serenda-grad-footer" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6f9a83"/><stop offset=".55" stop-color="#33594a"/><stop offset="1" stop-color="#22352c"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#serenda-grad-footer)"/><path d="M43.5 19.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2 5.7-10.3 11.1.8 5.2 6.2 7.4 13 9.3 6.8 1.9 11.7 4.2 11.7 9.7 0 5.8-5.7 9.8-12.8 9.2-5-.4-9.5-2.9-11.9-6.8" fill="none" stroke="#f7f2e8" stroke-width="6.5" stroke-linecap="round"/><circle cx="46" cy="46" r="4.2" fill="#c9a45c" stroke="#22352c" stroke-width="2"/></svg><span>Serenda — serenidade e agenda. Sua agenda confirmada com calma, humano quando importa.</span></span><span><a href="#piloto">Piloto</a> · <a href="#faq">Perguntas</a> · <a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></span></footer>
-
-<script>
-(function(){
-var chat=document.getElementById('baChat'),panel=document.getElementById('baPanel');
-var chatMeta=document.getElementById('baChatMeta'),panelMeta=document.getElementById('baPanelMeta');
-var tabs=[].slice.call(document.querySelectorAll('[data-ba]'));
-if(!chat||!panel||!tabs.length)return;
-var views={
-antes:{chatMeta:'18h42 · clínica fechada',panelMeta:'O que a equipe encontra ao abrir',
-chat:[['patient','Boa noite, preciso remarcar amanhã. Consigo quinta de manhã?']],
-panel:[['Mensagem perdida na conversa','Chegou depois do fechamento, entre dezenas de outras.'],['Horário de amanhã em aberto','Ninguém sabe se a paciente vem, até ela não aparecer.'],['Recepção começa apagando incêndio','Procurar a conversa, entender o pedido e só então decidir.']]},
-serenda:{chatMeta:'18h42 · pedido registrado',panelMeta:'Uma fila curta, uma tarefa por vez',
-chat:[['patient','Boa noite, preciso remarcar amanhã. Consigo quinta de manhã?'],['clinic','Boa noite, Maria. A clínica já fechou por hoje, mas registrei seu pedido e a preferência por quinta de manhã. A recepção confirma no próximo expediente.']],
-panel:[['Remarcação pendente','Maria · prefere quinta de manhã · recepção confirma a vaga.'],['Horário de amanhã sinalizado','A vaga pode ser oferecida a quem espera, se a equipe quiser.'],['Nada para caçar na conversa','Pedido, preferência e próximo passo já estão na fila.']]}
-};
-function render(name){
-var view=views[name];
-tabs.forEach(function(t){t.setAttribute('aria-pressed',t.dataset.ba===name?'true':'false');});
-chatMeta.textContent=view.chatMeta;panelMeta.textContent=view.panelMeta;
-chat.innerHTML='';view.chat.forEach(function(m){var p=document.createElement('p');p.className='bubble'+(m[0]==='patient'?' me':'');p.textContent=m[1];chat.appendChild(p);});
-panel.innerHTML='';view.panel.forEach(function(item){var li=document.createElement('li');var strong=document.createElement('strong');strong.textContent=item[0];li.appendChild(strong);li.appendChild(document.createTextNode(item[1]));panel.appendChild(li);});
-}
-tabs.forEach(function(t){t.addEventListener('click',function(){render(t.dataset.ba);});});
-render('antes');
-})();
-</script>
 
 <script>
 (function(){
