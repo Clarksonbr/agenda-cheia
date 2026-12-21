@@ -201,11 +201,54 @@ section[id]{scroll-margin-top:84px}
 footer .logo-mark{width:30px;height:30px;border-radius:9px;box-shadow:none}
 .footer-brand{display:inline-flex;align-items:center;gap:10px}
 @media(max-width:640px){.logo-mark{width:40px;height:40px}}
+
+/* Header premium flutuante — inspirado em SaaS/saúde premium, sem copiar */
+header{position:sticky;top:14px;z-index:40;margin:14px auto 0;padding:0 18px;background:transparent;border:0;box-shadow:none;backdrop-filter:none;pointer-events:none}
+.nav{pointer-events:auto;max-width:1160px;min-height:64px;padding:8px 10px 8px 18px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:28px;background:rgba(255,253,247,.84);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);border:1px solid rgba(51,89,74,.13);border-radius:999px;box-shadow:0 1px 2px rgba(34,53,44,.05),0 18px 44px -22px rgba(34,53,44,.34),inset 0 1px 0 rgba(255,255,255,.85);transition:box-shadow .28s ease,background .28s ease,transform .28s ease}
+header.scrolled .nav{background:rgba(255,253,247,.94);box-shadow:0 2px 4px rgba(34,53,44,.06),0 24px 52px -24px rgba(34,53,44,.42),inset 0 1px 0 rgba(255,255,255,.9)}
+.logo{gap:11px;min-height:44px;font-size:20.5px;font-weight:850}
+.logo-mark{width:40px;height:40px;border-radius:13px;box-shadow:0 10px 22px -12px rgba(51,89,74,.6),inset 0 1px 0 rgba(255,255,255,.25)}
+.logo:hover .logo-mark{transform:translateY(-1px)}
+.logo-mark{transition:transform .22s ease}
+header nav{justify-self:center;gap:4px;padding:4px;background:rgba(232,239,228,.55);border:1px solid rgba(51,89,74,.07);border-radius:999px}
+header nav a{min-height:38px;padding:8px 15px;font-size:14.5px;font-weight:650;color:#5d6a61;border-radius:999px;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+header nav a:hover{background:#fffdf7;color:var(--pine);box-shadow:0 4px 14px -8px rgba(34,53,44,.35)}
+header nav a.active{background:#fffdf7;color:var(--pine);box-shadow:0 6px 16px -9px rgba(34,53,44,.4)}
+.nav-cta{position:relative;overflow:hidden;min-height:46px;padding:12px 21px;gap:8px;display:inline-flex;align-items:center;font-size:14.5px;font-weight:800;letter-spacing:-.01em;background:linear-gradient(160deg,#477763,#2c4a3d 58%,#22352c);border:1px solid rgba(34,53,44,.35);border-radius:999px;box-shadow:0 14px 28px -14px rgba(34,53,44,.65),inset 0 1px 0 rgba(255,255,255,.22);transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.nav-cta:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);transition:transform .55s ease}
+.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.05);box-shadow:0 18px 34px -15px rgba(34,53,44,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.nav-cta:hover:after{transform:translateX(120%)}
+.nav-cta:active{transform:translateY(0) scale(.985)}
+.nav-cta .arrow{font-size:16px;line-height:1;transition:transform .2s ease}
+.nav-cta:hover .arrow{transform:translateX(2px)}
+section[id]{scroll-margin-top:104px}
+.hero{padding-top:52px}
+@media(max-width:1024px){.nav{column-gap:16px}header nav a{padding-inline:11px}}
+@media(max-width:900px){
+ header{top:10px;margin-top:10px;padding:0 14px}
+ .nav{grid-template-columns:1fr auto;grid-template-rows:auto auto;row-gap:8px;column-gap:12px;padding:10px 12px 12px 14px;border-radius:26px}
+ .logo{grid-column:1;grid-row:1}
+ .nav-cta{grid-column:2;grid-row:1;min-height:44px;padding:11px 16px}
+ header nav{grid-column:1/-1;grid-row:2;justify-self:stretch;overflow-x:auto;scrollbar-width:none;padding:4px}
+ header nav::-webkit-scrollbar{display:none}
+ header nav a{flex:0 0 auto;min-height:40px;padding:9px 14px}
+ section[id]{scroll-margin-top:132px}
+ .hero{padding-top:38px}
+}
+@media(max-width:640px){
+ header{padding:0 12px}
+ .nav{padding:9px 10px 11px 12px;border-radius:24px}
+ .logo{font-size:19px;gap:9px}
+ .logo-mark{width:38px;height:38px;border-radius:12px}
+ .nav-cta{padding:10px 14px;font-size:13.5px}
+ .mobile-cta a{border-radius:999px;border:1px solid rgba(34,53,44,.3);box-shadow:0 18px 38px -14px rgba(34,53,44,.55),inset 0 1px 0 rgba(255,255,255,.22)}
+}
+@media(prefers-reduced-motion:reduce){.nav,.nav-cta,.nav-cta:after,.logo-mark{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header><div class="wrap nav"><a class="logo" href="#conteudo" aria-label="Serenda — voltar ao início"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Serenda" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="serenda-grad" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6f9a83"/><stop offset=".55" stop-color="#33594a"/><stop offset="1" stop-color="#22352c"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#serenda-grad)"/><path d="M43.5 19.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2 5.7-10.3 11.1.8 5.2 6.2 7.4 13 9.3 6.8 1.9 11.7 4.2 11.7 9.7 0 5.8-5.7 9.8-12.8 9.2-5-.4-9.5-2.9-11.9-6.8" fill="none" stroke="#f7f2e8" stroke-width="6.5" stroke-linecap="round"/><circle cx="46" cy="46" r="4.2" fill="#c9a45c" stroke="#22352c" stroke-width="2"/></svg><span class="logo-word">Serenda<i>.</i></span></a><nav aria-label="Principal"><a href="#conteudo">Hoje</a><a href="#preview">Preview</a><a href="#calculadora">Calculadora</a><a href="#piloto">Piloto</a><a href="#faq">Perguntas</a></nav><a class="nav-cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min</a></div></header>
+<header><div class="wrap nav"><a class="logo" href="#conteudo" aria-label="Serenda — voltar ao início"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Serenda" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="serenda-grad" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6f9a83"/><stop offset=".55" stop-color="#33594a"/><stop offset="1" stop-color="#22352c"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#serenda-grad)"/><path d="M43.5 19.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2 5.7-10.3 11.1.8 5.2 6.2 7.4 13 9.3 6.8 1.9 11.7 4.2 11.7 9.7 0 5.8-5.7 9.8-12.8 9.2-5-.4-9.5-2.9-11.9-6.8" fill="none" stroke="#f7f2e8" stroke-width="6.5" stroke-linecap="round"/><circle cx="46" cy="46" r="4.2" fill="#c9a45c" stroke="#22352c" stroke-width="2"/></svg><span class="logo-word">Serenda<i>.</i></span></a><nav aria-label="Principal"><a href="#conteudo">Hoje</a><a href="#preview">Preview</a><a href="#calculadora">Calculadora</a><a href="#piloto">Piloto</a><a href="#faq">Perguntas</a></nav><a class="nav-cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min <span class="arrow" aria-hidden="true">→</span></a></div></header>
 <main id="conteudo" class="wrap">
 <div class="hero">
 <div>
@@ -459,6 +502,13 @@ update();
 </script>
 <script>
 (function(){var bar=document.querySelector('.mobile-cta');if(!bar||!('IntersectionObserver' in window))return;var targets=[document.getElementById('piloto'),document.querySelector('.final')].filter(Boolean);var visible=new Set();var io=new IntersectionObserver(function(entries){entries.forEach(function(e){e.isIntersecting?visible.add(e.target):visible.delete(e.target);});bar.style.display=visible.size?'none':'';},{threshold:.12});targets.forEach(function(t){io.observe(t);});})();
+</script>
+<script>
+(function(){var h=document.querySelector('header');if(!h)return;var on=function(){h.classList.toggle('scrolled',window.scrollY>24)};on();window.addEventListener('scroll',on,{passive:true});
+var links=[].slice.call(document.querySelectorAll('header nav a[href^="#"]'));if(!('IntersectionObserver' in window))return;
+var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&map[e.target.id]){links.forEach(function(a){a.classList.remove('active');a.removeAttribute('aria-current')});map[e.target.id].classList.add('active');map[e.target.id].setAttribute('aria-current','true')}})},{rootMargin:'-38% 0px -52% 0px'});
+Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});})();
 </script>
 </body>
 </html>
