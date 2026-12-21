@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#243d33">
+<meta name="theme-color" content="#f7f2e8">
 <title>Serenda — sua agenda confirmada com calma</title>
 <meta name="description" content="Serenda, de serenidade e agenda: confirmação e recuperação de horários pelo WhatsApp para clínicas e estética, com recepção calma e humano só quando importa.">
 <meta property="og:title" content="Serenda — sua agenda confirmada com calma">
@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://clarksonbr.github.io/agenda-cheia/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2333594a'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial,sans-serif' font-size='36' font-weight='700' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27%2333594a%27%2F%3E%3Cpath%20d%3D%27M43.5%2019.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2%205.7-10.3%2011.1.8%205.2%206.2%207.4%2013%209.3%206.8%201.9%2011.7%204.2%2011.7%209.7%200%205.8-5.7%209.8-12.8%209.2-5-.4-9.5-2.9-11.9-6.8%27%20fill%3D%27none%27%20stroke%3D%27%23f7f2e8%27%20stroke-width%3D%276.5%27%20stroke-linecap%3D%27round%27%2F%3E%3Ccircle%20cx%3D%2746%27%20cy%3D%2746%27%20r%3D%274.2%27%20fill%3D%27%23c9a45c%27%20stroke%3D%27%2322352c%27%20stroke-width%3D%272%27%2F%3E%3C%2Fsvg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Serenda","description":"Serenidade e agenda: confirmação e recuperação de horários pelo WhatsApp para clínicas e estética, com recepção calma e humano quando importa.","url":"https://clarksonbr.github.io/agenda-cheia/","areaServed":"BR","offers":{"@type":"Offer","price":"497","priceCurrency":"BRL","description":"Piloto fundador: implantação R$ 997 em 2x + R$ 497/mês após funcionar, sem fidelidade."}}</script>
 <style>
 :root{--pine:#22352c;--pine2:#33594a;--teal:#3f6f5f;--mint:#8fb8a4;--mint-soft:#e8efe4;--gold:#b08d4f;--ink:#26312b;--muted:#5d6a61;--line:#e3dccb;--bg:#f7f2e8;--card:#fffdf7;--r:22px;--shadow:0 24px 60px -24px rgba(34,53,44,.30)}
@@ -153,11 +153,59 @@ section[id]{scroll-margin-top:96px}
 .close-timeline span{color:#d8e4d6;font-size:14.5px}
 @media(max-width:900px){.ba-grid{grid-template-columns:1fr}.moments{grid-template-columns:1fr}.close-timeline{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.before-after{padding:26px 18px}.ba-tabs button{flex:1 1 100%}.ba-chat{min-height:auto}.close-timeline{grid-template-columns:1fr}}
+
+/* Header Serenda: faixa única, alinhada e sem espaço morto */
+header{margin:0;border-top:0;background:rgba(247,242,232,.94);box-shadow:0 1px 0 rgba(227,220,203,.9)}
+.nav{max-width:1180px;min-height:68px;margin-inline:auto;padding:10px 22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:24px}
+.logo{justify-self:start;gap:10px;min-height:44px;font-size:20px;line-height:1;white-space:nowrap}
+.logo .mark{flex:0 0 auto;width:40px;height:40px;border-radius:12px;font-size:20px;line-height:1;box-shadow:0 10px 22px -12px rgba(51,89,74,.55)}
+header nav{justify-self:center;align-items:center;gap:2px;flex-wrap:nowrap}
+header nav a{display:inline-flex;align-items:center;min-height:44px;padding:9px 12px;border-radius:999px;font-size:15px;line-height:1;white-space:nowrap}
+header nav a:hover{background:rgba(232,239,228,.85)}
+.nav-cta{justify-self:end;min-height:44px;padding:10px 18px;font-size:15px;line-height:1;white-space:nowrap;box-shadow:0 12px 26px -16px rgba(51,89,74,.65)}
+.nav-cta:hover{background:var(--pine)}
+section[id]{scroll-margin-top:84px}
+.hero{padding-top:56px}
+@media(max-width:1024px){
+  .nav{column-gap:14px;padding-inline:18px}
+  header nav a{padding-inline:9px;font-size:14.5px}
+  .nav-cta{padding-inline:15px}
+}
+@media(max-width:900px){
+  header{position:static}
+  .nav{min-height:0;padding:10px 18px 12px;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:14px;row-gap:10px}
+  .logo{grid-column:1;grid-row:1;min-height:44px}
+  .nav-cta{grid-column:2;grid-row:1}
+  header nav{grid-column:1/-1;grid-row:2;justify-self:stretch;order:initial;width:auto;gap:8px;padding:0 0 2px}
+  header nav a{min-height:44px;padding:9px 14px}
+  section[id]{scroll-margin-top:18px}
+  .hero{padding-top:42px}
+}
+@media(max-width:640px){
+  .nav{padding-inline:16px}
+  .logo{font-size:19px}
+  .logo .mark{width:38px;height:38px;border-radius:11px}
+  .nav-cta{min-height:44px;padding:9px 14px;font-size:14px}
+  .hero{padding-top:34px}
+}
+@media(max-width:380px){
+  .nav{padding-inline:14px;column-gap:10px}
+  .logo{gap:8px;font-size:18px}
+  .nav-cta{padding-inline:12px;font-size:13.5px}
+}
+
+/* Logo Serenda: S-caminho + ponto de confirmação */
+.logo-mark{display:block;flex:0 0 auto;width:42px;height:42px;border-radius:13px;box-shadow:0 12px 26px -14px rgba(51,89,74,.65)}
+.logo-word{letter-spacing:-.025em}
+.logo-word i{font-style:normal;color:var(--gold)}
+footer .logo-mark{width:30px;height:30px;border-radius:9px;box-shadow:none}
+.footer-brand{display:inline-flex;align-items:center;gap:10px}
+@media(max-width:640px){.logo-mark{width:40px;height:40px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header><div class="wrap nav"><a class="logo" href="#conteudo" aria-label="Serenda — voltar ao início"><span class="mark" aria-hidden="true">S</span>Serenda</a><nav aria-label="Principal"><a href="#conteudo">Hoje</a><a href="#preview">Preview</a><a href="#calculadora">Calculadora</a><a href="#piloto">Piloto</a><a href="#faq">Perguntas</a><a class="nav-cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="#conteudo" aria-label="Serenda — voltar ao início"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Serenda" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="serenda-grad" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6f9a83"/><stop offset=".55" stop-color="#33594a"/><stop offset="1" stop-color="#22352c"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#serenda-grad)"/><path d="M43.5 19.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2 5.7-10.3 11.1.8 5.2 6.2 7.4 13 9.3 6.8 1.9 11.7 4.2 11.7 9.7 0 5.8-5.7 9.8-12.8 9.2-5-.4-9.5-2.9-11.9-6.8" fill="none" stroke="#f7f2e8" stroke-width="6.5" stroke-linecap="round"/><circle cx="46" cy="46" r="4.2" fill="#c9a45c" stroke="#22352c" stroke-width="2"/></svg><span class="logo-word">Serenda<i>.</i></span></a><nav aria-label="Principal"><a href="#conteudo">Hoje</a><a href="#preview">Preview</a><a href="#calculadora">Calculadora</a><a href="#piloto">Piloto</a><a href="#faq">Perguntas</a></nav><a class="nav-cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min</a></div></header>
 <main id="conteudo" class="wrap">
 <div class="hero">
 <div>
@@ -330,7 +378,7 @@ section[id]{scroll-margin-top:96px}
 <section><div class="final"><div class="eyebrow" style="color:#d9c493">Próximo passo</div><h2>Veja com o nome da sua clínica. Depois, decida com números.</h2><p>Sem compromisso e sem trocar seu sistema. Se a demo não fizer sentido para a sua agenda, paramos ali.</p><ol class="close-timeline"><li><strong>1 · Demo de 15 minutos</strong><span>Confirmação, remarcação, caso sensível e relatório, com o nome da sua clínica.</span></li><li><strong>2 · Baseline de 4 semanas</strong><span>Agendados, faltas, ticket e lembretes de hoje, antes de mudar qualquer coisa.</span></li><li><strong>3 · Implantação em 7 dias</strong><span>Textos aprovados, recepção treinada e entrada por uma parte da agenda.</span></li><li><strong>4 · Decisão em 30 dias</strong><span>Relatório comparado à baseline. Continua só se os números justificarem.</span></li></ol><a class="cta" href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Ver demo de 15 minutos com o nome da sua clínica</a></div></section>
 </main>
 <div class="mobile-cta"><a href="mailto:vipecefa16@gmail.com?subject=Quero%20uma%20demonstra%C3%A7%C3%A3o%20da%20Serenda&body=Cl%C3%ADnica%3A%0ASegmento%3A%0ACidade%3A%0AWhatsApp%20para%20retorno%3A%0A">Demo de 15 min com o nome da sua clínica</a></div>
-<footer class="wrap"><span>Serenda — serenidade e agenda. Sua agenda confirmada com calma, humano quando importa.</span><span><a href="#piloto">Piloto</a> · <a href="#faq">Perguntas</a> · <a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></span></footer>
+<footer class="wrap"><span class="footer-brand"><svg class="logo-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Serenda" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="serenda-grad-footer" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6f9a83"/><stop offset=".55" stop-color="#33594a"/><stop offset="1" stop-color="#22352c"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#serenda-grad-footer)"/><path d="M43.5 19.5c-3.2-4.1-8-6.2-13.2-5.5-6.8.9-11.2 5.7-10.3 11.1.8 5.2 6.2 7.4 13 9.3 6.8 1.9 11.7 4.2 11.7 9.7 0 5.8-5.7 9.8-12.8 9.2-5-.4-9.5-2.9-11.9-6.8" fill="none" stroke="#f7f2e8" stroke-width="6.5" stroke-linecap="round"/><circle cx="46" cy="46" r="4.2" fill="#c9a45c" stroke="#22352c" stroke-width="2"/></svg><span>Serenda — serenidade e agenda. Sua agenda confirmada com calma, humano quando importa.</span></span><span><a href="#piloto">Piloto</a> · <a href="#faq">Perguntas</a> · <a href="mailto:vipecefa16@gmail.com">vipecefa16@gmail.com</a></span></footer>
 
 <script>
 (function(){
